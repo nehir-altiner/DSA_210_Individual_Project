@@ -4,7 +4,7 @@
 
 **Author:** Nehir Altiner\
 **Course:** DSA210 – Introduction to Data Science\
-**Status:** Project proposal — data collection pending
+**Status:** Project proposal — data preprocessing and analysis pending
 
 ## Motivation
 
